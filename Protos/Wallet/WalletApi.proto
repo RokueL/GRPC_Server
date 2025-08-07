@@ -1,0 +1,13 @@
+syntax = "proto3";
+package Pb;
+import "Wallet/Wallet.proto";
+
+// 월렛 정보 요청
+message RequestWalletInfo{
+}
+message ResponseWalletInfo{
+  bool success = 1;
+  string message = 2;
+  Wallet Wallet = 3; // 성공 시 유저 정보 반환
+}
+

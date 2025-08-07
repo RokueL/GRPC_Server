@@ -1,0 +1,15 @@
+syntax = "proto3";
+package Pb;
+
+// 유저 테이블 컬럼
+message User {
+  int32 user_id = 1;
+  string nickname = 2;
+  string email = 3;
+  string reg_date = 4; // datetime string (간단하게)
+  string user_token = 5;
+}
+
+message UserInfoRes {
+  User user = 1;
+}

@@ -1,0 +1,15 @@
+syntax = "proto3";
+package Pb;
+
+// 유저 군단 테이블 컬럼
+message Army{
+  int32 solider_id = 1;
+  int32 solider_amount = 2;
+  int32 solider_reinforce = 3;
+  int32 solider_upgrade = 4;
+}
+
+
+message ArmyInfoRes {
+  repeated Army Armies = 1;
+}

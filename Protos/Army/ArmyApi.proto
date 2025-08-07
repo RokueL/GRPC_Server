@@ -1,0 +1,14 @@
+syntax = "proto3";
+package Pb;
+
+import "Army/Army.proto";
+
+// 유저 군단 정보 요청
+message RequestArmyInfo{
+}
+message ResponseArmyInfo{
+  bool success = 1;
+  string message = 2;
+  Army Army = 3;
+}
+

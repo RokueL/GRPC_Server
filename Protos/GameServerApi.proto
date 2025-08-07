@@ -1,0 +1,23 @@
+﻿syntax = "proto3";
+package Pb;
+
+import "GameServer.proto";
+import "User/UserApi.proto";
+import "Wallet/WalletApi.proto";
+import "Army/ArmyApi.proto";
+import "FirstReward/FirstRewardApi.proto";
+
+service GameService{
+  // 유저 정보
+  rpc SendLogin(LoginRequest) returns (Response);
+  rpc SendRegister(RegisterRequest) returns (Response);
+  
+  // 초기 보상
+  rpc SendFirstReward(RequestFirstReward) returns (Response);
+  
+  // 군단 정보
+  rpc SendArmyInfo(RequestArmyInfo) returns (Response);
+  
+  // 지갑 정보
+  rpc SendWalletInfo(RequestWalletInfo) returns (Response);
+}

@@ -1,0 +1,18 @@
+syntax = "proto3";
+package Pb;
+
+import "User/User.proto";
+import "Wallet/Wallet.proto";
+import "Army/Army.proto";
+
+message Response {
+  int32 Result = 1;
+  string Message = 2;
+  
+  //반환들
+  oneof res {
+    UserInfoRes UserInfoRes = 10;
+    WalletInfoRes WalletInfoRes = 11;
+    ArmyInfoRes ArmyInfoRes = 12;
+  }
+}

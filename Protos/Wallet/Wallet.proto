@@ -1,0 +1,14 @@
+syntax = "proto3";
+package Pb;
+
+
+// 월렛 테이블 컬럼
+message Wallet {
+  int32 gold = 2;
+  int32 stardust = 3;
+  int32 diamond = 4;
+}
+
+message WalletInfoRes {
+  Wallet wallet = 1;
+}

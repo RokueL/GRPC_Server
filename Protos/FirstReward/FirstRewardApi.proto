@@ -1,0 +1,10 @@
+syntax = "proto3";
+package Pb;
+
+// 첫 로그인 보상
+message RequestFirstReward{
+}
+message ResponseFirstReward{
+  bool success = 1;
+  string message = 2;
+}
